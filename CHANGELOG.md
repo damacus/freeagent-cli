@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.7.1](https://github.com/damacus/freeagent-cli/compare/v0.7.0...v0.7.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/urfave/cli/v3 to v3.16.0 ([#76](https://github.com/damacus/freeagent-cli/issues/76)) ([e6ab17b](https://github.com/damacus/freeagent-cli/commit/e6ab17b74c044d2f4719a45b8c80e78d4787783c))
+* **deps:** update module github.com/urfave/cli/v3 to v3.16.1 ([#80](https://github.com/damacus/freeagent-cli/issues/80)) ([ada9a15](https://github.com/damacus/freeagent-cli/commit/ada9a15ecf12a336e69aa539aef95e2155dbb6bb))
+* **deps:** update module github.com/urfave/cli/v3 to v3.16.2 ([#81](https://github.com/damacus/freeagent-cli/issues/81)) ([a68f2ee](https://github.com/damacus/freeagent-cli/commit/a68f2eee93f58264fec6ba83091cc507b1df095e))
+* **deps:** update module github.com/zalando/go-keyring to v0.2.9 ([#77](https://github.com/damacus/freeagent-cli/issues/77)) ([84857a5](https://github.com/damacus/freeagent-cli/commit/84857a5e98cfee2dc74e411aefd1707fd0c331b7))
+* gate Renovate automerge on age and CI ([3713593](https://github.com/damacus/freeagent-cli/commit/37135935314523081f454e0e2c411e4377dfa272))
+
 ## [0.7.0](https://github.com/damacus/freeagent-cli/compare/v0.6.0...v0.7.0) (2026-12-07)
 
 
